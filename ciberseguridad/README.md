@@ -10,7 +10,7 @@ Al terminar el curso sabrás:
 
 - Reconocer las amenazas más comunes: phishing, malware, ransomware y estafas.
 - Crear y gestionar contraseñas seguras y activar la autenticación en dos pasos.
-- Navegar y conectarte a redes wifi de forma segura.
+- Navegar y conectarte a redes wifi de forma segura, y configurar tu propia red wifi paso a paso.
 - Proteger tu móvil, tu ordenador y tus copias de seguridad.
 - Entender los conceptos básicos que usa un profesional de la seguridad.
 
@@ -24,17 +24,18 @@ Al terminar el curso sabrás:
 1. [Qué es la ciberseguridad y amenazas comunes](01-que-es-la-ciberseguridad.md) ✅
 2. [Contraseñas seguras y autenticación en dos pasos](02-contrasenas-seguras-y-2fa.md) ✅
 3. [Seguridad en redes wifi y navegación segura](03-wifi-y-navegacion-segura.md) ✅
-4. Cómo reconocer correos y mensajes fraudulentos (phishing)
-5. Antivirus, actualizaciones y protección del ordenador
-6. Seguridad en el móvil: aplicaciones y permisos
-7. Copias de seguridad: la regla 3-2-1
-8. Privacidad en redes sociales
-9. Compras y banca online seguras
-10. Qué hacer si te han hackeado una cuenta
-11. Introducción a la criptografía: cifrado y hashes
-12. Seguridad para programadores: buenas prácticas en tu código
-13. Laboratorio seguro: practicar en tu propio equipo
-14. Salidas profesionales en ciberseguridad y certificaciones
+4. [Cómo configurar una red wifi paso a paso](04-como-configurar-una-red-wifi.md) ✅
+5. Cómo reconocer correos y mensajes fraudulentos (phishing)
+6. Antivirus, actualizaciones y protección del ordenador
+7. Seguridad en el móvil: aplicaciones y permisos
+8. Copias de seguridad: la regla 3-2-1
+9. Privacidad en redes sociales
+10. Compras y banca online seguras
+11. Qué hacer si te han hackeado una cuenta
+12. Introducción a la criptografía: cifrado y hashes
+13. Seguridad para programadores: buenas prácticas en tu código
+14. Laboratorio seguro: practicar en tu propio equipo
+15. Salidas profesionales en ciberseguridad y certificaciones
 
 Las lecciones marcadas con ✅ ya están publicadas; el resto se irá añadiendo cada día.
 
