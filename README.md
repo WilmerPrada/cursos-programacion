@@ -13,6 +13,7 @@ Cursos de programación paso a paso, en español y pensados para principiantes. 
 | [Bases de datos con SQLite](bases-de-datos-sqlite/README.md) | Guardar y consultar datos con SQLite desde Python | Principiante con bases de Python |
 | [HTML, CSS y JavaScript](html-css-javascript/README.md) | Crear páginas web con HTML, CSS, Bootstrap y JavaScript | Principiante |
 | [Git y GitHub](git-y-github/README.md) | Control de versiones y trabajo con repositorios | Principiante |
+| [Ciberseguridad](ciberseguridad/README.md) | Proteger tus cuentas y dispositivos: amenazas, contraseñas, 2FA y navegación segura | Principiante |
 
 ## Cómo seguir los cursos
 
